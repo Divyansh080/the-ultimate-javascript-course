@@ -32,7 +32,7 @@ console.log(c);
 let s=["hello" ,'java' ,`script`]
 
 console.log(`this prints string and value ${a}`);
-
+// most populer way used by developer.
 
 // numbers 
 // 15, 15.8 both are consider as a numbers

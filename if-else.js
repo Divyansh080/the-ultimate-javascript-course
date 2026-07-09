@@ -1,12 +1,13 @@
-let a=0,b=0.1;
-if (a>=b){
+let a=80,b=80;
+
+if (a>b){
     console.log(`greater val ${a}`);
 }
 else if(a==b) {
     console.log(`both are same ${a}==${b}`);  
 } 
 else{
-    console.log(`greater val ${b}`);   
+    console.log(`greater val B ${b}`);   
 }
 
 
