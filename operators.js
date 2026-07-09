@@ -39,6 +39,12 @@ console.log(12<=13);
 // unary operator
 // works on only single value/variable. // sirf ek variable ki value pr kaam krta he.
 let b=10;
+// + ,-, ++, --
+
+console.log(+"55"); // if data can be convert in number + convert it in number.  
+console.log(+"white"); // NaN not working with strings.
+
+
 console.log('post-increment-',b++); // first print b=10 then increment with 1.  // pahle use kro fir increment kro
 console.log('pre-increment-',++b); // first increment b=11 then print value.  // pahle increment kro fir print kro
 console.log('pre-decrement-',b--);
@@ -50,3 +56,8 @@ console.log("post-decrement-",--b);
 // ?:
 a==b ? console.log("both are same"):console.log("Not same");   // used when we need to put condition and arguement in one sigle line. and reduce line of code.  
 // if else jesi condition ko ek hi line me likhne and line of code kam krne k liye.
+
+ console.log(a instanceof Array); // check if the var is member of given name. bloodline
+//  it only used for refernce datatype only.
+////// check krta he ki a Array ka vansaj he ki nahi 
+ 
